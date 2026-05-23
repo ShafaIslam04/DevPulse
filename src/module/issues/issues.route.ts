@@ -1,8 +1,9 @@
 import { Router } from "express";
 import { issueController } from "./issues.controller";
-import auth from "../middleware/auth.middleware";
 import { USER_ROLE } from "../../types";
-import issueAccess from "../middleware/issueAccess.middleware";
+import auth from "../../middleware/auth.middleware";
+import issueAccess from "../../middleware/issueAccess.middleware";
+
 
 const route = Router();
 route.post(

@@ -1,13 +1,14 @@
 import type { NextFunction, Request, Response } from "express";
-import { sendError } from "../../utility/response";
 import jwt, { type JwtPayload } from "jsonwebtoken";
-import config from "../../config";
-import { pool } from "../../db";
-import type { ROLES } from "../../types";
-import { db } from "../../db/query";
+import type { ROLES } from "../types";
+import { sendError } from "../utility/response";
+import config from "../config";
+import { db } from "../db/query";
+
+
+
 
 const auth = (...roles: ROLES[]) => {
-  console.log("roles", roles);
   return async (req: Request, res: Response, next: NextFunction) => {
     try {
       const token = req.headers.authorization;
@@ -28,7 +29,7 @@ const auth = (...roles: ROLES[]) => {
         return sendError(res, 404, "User Not Found");
       }
       if (roles.length && !roles.includes(user.rows[0].role)) {
-        console.log(user.rows[0].role);
+  
 
         return sendError(res, 403, "Forbidden");
       }

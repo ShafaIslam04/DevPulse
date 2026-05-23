@@ -1,7 +1,9 @@
 import type { NextFunction, Request, Response } from "express";
 import type { JwtPayload } from "jsonwebtoken";
-import { sendError } from "../../utility/response";
-import { db } from "../../db/query";
+import { db } from "../db/query";
+import { sendError } from "../utility/response";
+
+
 
 const issueAccess = () => {
   return async (req: Request, res: Response, next: NextFunction) => {

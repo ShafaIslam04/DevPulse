@@ -2,7 +2,8 @@ import express, { type Request, type Response } from "express";
 import cors from "cors";
 import { authRouter } from "./module/auth/auth.route";
 import { issueRoute } from "./module/issues/issues.route";
-import globalErrorHandler from "./module/middleware/globalErrorHandler";
+import globalErrorHandler from "./middleware/globalErrorHandler";
+
 
 const app = express();
 app.use(express.json());
