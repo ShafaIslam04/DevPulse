@@ -22,7 +22,7 @@
 ## Setup Instructions
 ### Step 1 - Clone Repository
 ```bash
-git clone https://github.com/your-repo/devpulse-backend.git
+git clone https://github.com/ShafaIslam04/DevPulse.git
 cd devpulse-backend
 ```
 
