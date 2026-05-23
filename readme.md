@@ -2,6 +2,9 @@
 
 ***This is a modular REST API backend for managing issues (bugs & feature requests) with role-based access control using JWT authentication.***
 
+## Live URL :
+### https://dev-pulse-j6991r9b3-shafa-s-projects.vercel.app
+
 ## Features
 ### 
 - JWT Authentication (Login / Signup)
